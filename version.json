@@ -1,7 +1,7 @@
 {
-  "version": "3.9.0",
-  "notes": "التحديث بقى بزرار واحد من جوه البانل",
+  "version": "3.10.0",
+  "notes": "اختيار التراك من البانل، والتراكات الناقصة بتتضاف لوحدها",
   "url": "https://github.com/osamahashem201710-bot/satr/releases/latest",
-  "win": "https://github.com/osamahashem201710-bot/satr/releases/download/v3.9/SATR_v3.9_Windows.zip",
-  "mac": "https://github.com/osamahashem201710-bot/satr/releases/download/v3.9/SATR_v3.9_Mac.zip"
+  "win": "https://github.com/osamahashem201710-bot/satr/releases/download/v3.10/SATR_v3.10_Windows.zip",
+  "mac": "https://github.com/osamahashem201710-bot/satr/releases/download/v3.10/SATR_v3.10_Mac.zip"
 }
