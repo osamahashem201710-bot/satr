@@ -1,5 +1,7 @@
 {
-  "version": "3.8.0",
-  "notes": "تقسيم السابتايتل الطويل أوتوماتيك، والقوالب جوه الإضافة",
-  "url": "https://github.com/osamahashem201710-bot/satr/releases/latest"
+  "version": "3.9.0",
+  "notes": "التحديث بقى بزرار واحد من جوه البانل",
+  "url": "https://github.com/osamahashem201710-bot/satr/releases/latest",
+  "win": "https://github.com/osamahashem201710-bot/satr/releases/download/v3.9/SATR_v3.9_Windows.zip",
+  "mac": "https://github.com/osamahashem201710-bot/satr/releases/download/v3.9/SATR_v3.9_Mac.zip"
 }
