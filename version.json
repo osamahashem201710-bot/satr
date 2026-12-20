@@ -1,7 +1,7 @@
 {
-  "version": "3.10.0",
-  "notes": "اختيار التراك من البانل، والتراكات الناقصة بتتضاف لوحدها",
+  "version": "3.11.0",
+  "notes": "تاب «خام» جديد (طولي وعرضي، الرئيسية والآن): شيت الصحفي، العنوان والمكان والمصدر والإحالات والترجمة بزرار واحد. والتاب الأول بقى اسمه «فيديو جراف» وفيه اختيار الإحالة",
   "url": "https://github.com/osamahashem201710-bot/satr/releases/latest",
-  "win": "https://github.com/osamahashem201710-bot/satr/releases/download/v3.10/SATR_v3.10_Windows.zip",
-  "mac": "https://github.com/osamahashem201710-bot/satr/releases/download/v3.10/SATR_v3.10_Mac.zip"
+  "win": "https://github.com/osamahashem201710-bot/satr/releases/download/v3.11/SATR_v3.11_Windows.zip",
+  "mac": "https://github.com/osamahashem201710-bot/satr/releases/download/v3.11/SATR_v3.11_Mac.zip"
 }
