@@ -1,7 +1,7 @@
 {
-  "version": "3.11.0",
-  "notes": "تاب «خام» جديد (طولي وعرضي، الرئيسية والآن): شيت الصحفي، العنوان والمكان والمصدر والإحالات والترجمة بزرار واحد. والتاب الأول بقى اسمه «فيديو جراف» وفيه اختيار الإحالة",
+  "version": "3.13.0",
+  "notes": "جديد: نوع «مصدر» في فيديو جراف (قالب المعلومة)، ودمج السطور، و«الترجمة بس» في الخام، وكتابة توقيت القص بإيدك، واللغة «تلقائي» بقت بتعرف العربي، وإصلاح قراية الصوت، وإصلاح كروت الإحالة اللي كانت بتطلع Media offline.",
   "url": "https://github.com/osamahashem201710-bot/satr/releases/latest",
-  "win": "https://github.com/osamahashem201710-bot/satr/releases/download/v3.11/SATR_v3.11_Windows.zip",
-  "mac": "https://github.com/osamahashem201710-bot/satr/releases/download/v3.11/SATR_v3.11_Mac.zip"
+  "win": "https://github.com/osamahashem201710-bot/satr/releases/download/v3.13/SATR_v3.13_Windows.zip",
+  "mac": "https://github.com/osamahashem201710-bot/satr/releases/download/v3.13/SATR_v3.13_Mac.zip"
 }
