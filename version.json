@@ -1,7 +1,7 @@
 {
-  "version": "3.13.0",
-  "notes": "جديد: نوع «مصدر» في فيديو جراف (قالب المعلومة)، ودمج السطور، و«الترجمة بس» في الخام، وكتابة توقيت القص بإيدك، واللغة «تلقائي» بقت بتعرف العربي، وإصلاح قراية الصوت، وإصلاح كروت الإحالة اللي كانت بتطلع Media offline.",
+  "version": "3.14.0",
+  "notes": "إصلاح: فيديو جراف مع الصوت كان بيقف برسالة toFixed لو فيه سطر «مصدر».",
   "url": "https://github.com/osamahashem201710-bot/satr/releases/latest",
-  "win": "https://github.com/osamahashem201710-bot/satr/releases/download/v3.13/SATR_v3.13_Windows.zip",
-  "mac": "https://github.com/osamahashem201710-bot/satr/releases/download/v3.13/SATR_v3.13_Mac.zip"
+  "win": "https://github.com/osamahashem201710-bot/satr/releases/download/v3.14/SATR_v3.14_Windows.zip",
+  "mac": "https://github.com/osamahashem201710-bot/satr/releases/download/v3.14/SATR_v3.14_Mac.zip"
 }
