@@ -1,7 +1,7 @@
 {
-  "version": "3.14.0",
-  "notes": "إصلاح: فيديو جراف مع الصوت كان بيقف برسالة toFixed لو فيه سطر «مصدر».",
+  "version": "3.15.0",
+  "notes": "جديد: تاب «شبكات» (تتبّع المذيع وكيفريمز تلقائي والعنوان الرئيسي)، وتاب «ثمبنيل» جوه فوتوشوب، وزرار «نزّل التعديلات»، و«عداد» و«اقتباس» و«مصدر فيديو» بالقالب الجديد، وتسطيب الماك من غير ريستارت.",
   "url": "https://github.com/osamahashem201710-bot/satr/releases/latest",
-  "win": "https://github.com/osamahashem201710-bot/satr/releases/download/v3.14/SATR_v3.14_Windows.zip",
-  "mac": "https://github.com/osamahashem201710-bot/satr/releases/download/v3.14/SATR_v3.14_Mac.zip"
+  "win": "https://github.com/osamahashem201710-bot/satr/releases/download/v3.15/SATR_v3.15_Windows.zip",
+  "mac": "https://github.com/osamahashem201710-bot/satr/releases/download/v3.15/SATR_v3.15_Mac.zip"
 }
