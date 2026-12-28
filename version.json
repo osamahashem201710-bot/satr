@@ -1,7 +1,7 @@
 {
-  "version": "3.15.0",
-  "notes": "جديد: تاب «شبكات» (تتبّع المذيع وكيفريمز تلقائي والعنوان الرئيسي)، وتاب «ثمبنيل» جوه فوتوشوب، وزرار «نزّل التعديلات»، و«عداد» و«اقتباس» و«مصدر فيديو» بالقالب الجديد، وتسطيب الماك من غير ريستارت.",
+  "version": "3.16.0",
+  "notes": "إصلاح: الاسترابة والخط والعنوان الفرعي والسؤال وباقي القوالب بقت تتسحب وتطول عادي بعد ما تنزل بمدة أقصر.",
   "url": "https://github.com/osamahashem201710-bot/satr/releases/latest",
-  "win": "https://github.com/osamahashem201710-bot/satr/releases/download/v3.15/SATR_v3.15_Windows.zip",
-  "mac": "https://github.com/osamahashem201710-bot/satr/releases/download/v3.15/SATR_v3.15_Mac.zip"
+  "win": "https://github.com/osamahashem201710-bot/satr/releases/download/v3.16/SATR_v3.16_Windows.zip",
+  "mac": "https://github.com/osamahashem201710-bot/satr/releases/download/v3.16/SATR_v3.16_Mac.zip"
 }
